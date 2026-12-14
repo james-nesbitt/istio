@@ -3,13 +3,13 @@ dependencies:
   repository: https://charts.jetstack.io
   version: v0.14.0
 - name: base
-  repository: https://istio-release.storage.googleapis.com/charts
+  repository: https://blob.istio.io/istio-release/charts
   version: 1.25.3
 - name: istiod
-  repository: https://istio-release.storage.googleapis.com/charts
+  repository: https://blob.istio.io/istio-release/charts
   version: 1.25.3
 - name: kgst
   repository: oci://ghcr.io/k0rdent/catalog/charts
   version: 2.0.1
-digest: sha256:d7eaeef7c326fa0e52c7e78492ea57d26bd01b7bb22f8510d9cf01040fe99dbd
-generated: "2026-05-29T14:22:34.844215+03:00"
+digest: sha256:ea6d07e5aec369bbe6a42b7c43a0408b52bae520dc55d714cbcef0dee04793ea
+generated: "2026-12-14T17:50:02.0798874+02:00"
